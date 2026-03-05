@@ -1,0 +1,205 @@
+/* ===================== */
+/* 🎨 THEME VARIABLES    */
+/* ===================== */
+:root {
+  --bg-color: #f2f4f7;
+  --text-color: #333;
+  --card-color: #ffffff;
+  --border-color: #ddd;
+  --hover-color: #eef1f7;
+  --accent-color: #007bff;
+  --accent-hover: #0056b3;
+  --accent-pressed: #004494;
+  --tracker-yellow: #fff6a0;
+  --tracker-yellow-text: #000;
+  --tracker-pink: #f8bbd0;
+  --tracker-pink-text: #000;
+  --highlight-color: #777;
+}
+
+.dark-mode {
+  --bg-color: #1e1e1e;
+  --text-color: #eaeaea;
+  --card-color: #2a2a2a;
+  --border-color: #444;
+  --hover-color: #2e2e2e;
+  --accent-color: #3391ff;
+  --accent-hover: #226bba;
+  --accent-pressed: #1a4f91;
+  --tracker-yellow: #fff176;
+  --tracker-yellow-text: #111;
+  --tracker-pink: #f48fb1;
+  --tracker-pink-text: #111;
+  --highlight-color: #ccc;
+}
+
+/* 🌗 Theme Toggle Button */
+#themeToggle {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 14px;
+  background-color: var(--card-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+#themeToggle:hover {
+  background-color: var(--hover-color);
+  border-color: var(--accent-color);
+}
+
+/* 🟡 Tracker Highlight (yellow) */
+.tracker-yellow {
+  background-color: var(--tracker-yellow) !important;
+  color: var(--tracker-yellow-text) !important;
+  border-left: 3px solid #e6c200;
+}
+
+/* 🌸 Tracker Highlight (pink) */
+.tracker-pink {
+  background-color: var(--tracker-pink) !important;
+  color: var(--tracker-pink-text) !important;
+  border-left: 3px solid #d16a8c;
+}
+
+/* ===================== */
+/* 🔤 BASE LAYOUT        */
+/* ===================== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 2%;
+  width: 100%;
+  box-sizing: border-box;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 1%;
+  font-size: 1.6em;
+  color: var(--text-color);
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+li {
+  width: 100%;
+  margin-bottom: 1%;
+  background-color: var(--card-color);
+  border-radius: 6px;
+  padding: 10px;
+  list-style: none;
+  box-sizing: border-box;
+  transition: background-color 0.3s;
+}
+
+/* ===================== */
+/* 🌐 FIRST-PARTY SITES  */
+/* ===================== */
+.origin {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--card-color);
+  padding: 1% 2%;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.origin:hover {
+  background-color: var(--hover-color);
+  border-color: var(--highlight-color);
+}
+
+/* ===================== */
+/* 🛰️ TRACKERS LIST      */
+/* ===================== */
+.targets {
+  list-style: disc;
+  margin: 1% 0 2% 5%;
+  padding: 0;
+  display: none;
+  width: 95%;
+  box-sizing: border-box;
+}
+
+.targets li {
+  background-color: var(--card-color);
+  padding: 0.8% 2%;
+  margin-bottom: 0.5%;
+  border-radius: 6px;
+  color: var(--text-color);
+  font-size: 0.9em;
+  border-left: 0.3em solid var(--border-color);
+  transition: background-color 0.2s;
+}
+
+.targets li:hover {
+  background-color: var(--hover-color);
+}
+
+/* Highlighted by category */
+.tracker-yellow {
+  background-color: var(--tracker-yellow) !important;
+}
+
+.tracker-pink {
+  background-color: var(--tracker-pink) !important;
+}
+
+/* Empty placeholder */
+.empty {
+  font-style: italic;
+  color: var(--highlight-color);
+  padding-left: 2%;
+}
+
+/* ===================== */
+/* 🧹 CLEAR BUTTON       */
+/* ===================== */
+button#downloadBtn,
+button#clearBtn {
+  display: block;
+  width: 100%;
+  padding: 1% 0;
+  margin-top: 2%;
+  background-color: var(--accent-color);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  box-sizing: border-box;
+}
+
+button#downloadBtn:hover,
+button#clearBtn:hover {
+  background-color: var(--accent-hover);
+}
+
+button#downloadBtn:active,
+button#clearBtn:active {
+  background-color: var(--accent-pressed);
+}
