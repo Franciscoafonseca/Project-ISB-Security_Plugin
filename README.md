@@ -20,25 +20,25 @@ Extensão para Firefox que deteta trackers (third-party requests) durante a nave
 - HTML/CSS
 
 ## Estrutura
-.
-├── manifest.json
-├── popup.html
-├── popup.js
-├── ui.html
-├── ui.js
-├── styles.css
-├── js/
-│   ├── background.js
-│   ├── store.js
-│   ├── storeChild.js
-├── ext-libs/
-│   └── dexie.js
-├── icons/
-├── notrack_blocklist.json
-├── untrusted_tlds.json
-├── package.json
-├── package-lock.json
-└── README.md
+.    
+├── manifest.json    
+├── popup.html         
+├── popup.js              
+├── ui.html              
+├── ui.js              
+├── styles.css                  
+├── js/                      
+│   ├── background.js                    
+│   ├── store.js                
+│   ├── storeChild.js                                      
+├── ext-libs/                   
+│   └── dexie.js                      
+├── icons/              
+├── notrack_blocklist.json                  
+├── untrusted_tlds.json                
+├── package.json               
+├── package-lock.json               
+└── README.md      
 
 ## Instalação
 1. Fazer download do projeto (.zip) e extrair
